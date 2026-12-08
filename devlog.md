@@ -35,3 +35,9 @@ The recursion adds up the mins and maxes like i wanted, all 4 test queries gave 
 ### Session 3 - Picking employees (planning)
 
 This part is probably going to be a little harder since I have to keep track of who has already been picked. I also need to check both restrictions before adding someone to a station. If someone cant work there I still need to keep them in the list for another station.
+
+## December 8, 2026 - 2:13 AM
+
+### Session 3 - Picking employees (reflection)
+
+Made a small test file with 4 people where ben cant work station 1 and cal cant work nights, and all 12 checks passed. Picking 0 just gives back everyone as leftover, and the pick and skip cases split people right so nobody shows up in both lists. Ben and cal never got picked where they arent allowed but they still stayed in the leftover list for later. Backtracking gave all 6 pairs for picking 2 and no repeats, and asking for more people than can work just fails. Didnt run into any recursion problems, the length check in the skip case also stops it from trying stuff that cant work.
