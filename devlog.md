@@ -59,3 +59,9 @@ plan(P) gave a full schedule right away with example-input-1, and its plan(M,E,N
 ### Session 5 - Final testing and cleanup (planning)
 
 The main code is together now so I want to run all the example files and make sure everything works. Im also going to test a few smaller cases that arent in the examples just to make sure I didnt miss anything. After that I need to finish the readme and check the git repo.
+
+## December 8, 2026 - 10:03 AM
+
+### Session 5 - Final testing and cleanup (reflection)
+
+Ran all 5 example files in separate swipl processes and they matched what I expected, 1, 3, 4 and 5 make valid plans and 2 is false (station 5 has min 3 and max 1). For the extra tests, not enough people, too many people and someone who cant work any shift all gave false, exactly enough gave 6 plans, the always idle station never showed up, and having no restriction facts at all still worked with 36 plans. Every plan from those tests passed my check. My first try at the example runner just hung because swipl ate the file name, so I fixed that, but I didnt have to change project2.pl at all. The readme is done and has the steps for running it from the command line.
