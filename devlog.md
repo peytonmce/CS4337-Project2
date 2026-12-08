@@ -47,3 +47,9 @@ Made a small test file with 4 people where ben cant work station 1 and cal cant 
 ### Session 4 - Putting the scheduler together (planning)
 
 Now I want to get all the smaller parts working together. The main thing is making sure there are enough people left for the other stations and that nobody gets assigned twice. I also need to split the final list back into the 3 different shifts.
+
+## December 8, 2026 - 5:29 AM
+
+### Session 4 - Putting the scheduler together (reflection)
+
+plan(P) gave a full schedule right away with example-input-1, and its plan(M,E,N) with the right stations in each shift (no station 3 in the morning). I wrote a check that makes sure everyone is used exactly once, the min and max are followed, and nobody is somewhere they want to avoid, and the first 2000 plans from backtracking all passed and were all different. The testing.pl queries like no_work and works_at(P,_,ophelia,1) never came back true, but running them as one big query just keeps searching (I stopped them after 60 seconds) since there are a ton of possible plans. So I didnt find a bug but I also cant say it checked every plan, the 2000 plans I checked are all early in the search. Next is running the other example files and some edge cases.
