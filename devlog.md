@@ -11,3 +11,9 @@ I have a draft of the scheduler but I want to go through it in smaller parts and
 ### Session 1 - Workstations and employees (planning)
 
 For this part im mainly looking at how to get all the workstation information. I need to make sure that stations that are idle dont show up in the list for that shift. Im going to use findall since it seems like the easiest way to get everything into a list.
+
+## December 7, 2026 - 11:52 PM
+
+### Session 1 - Workstations and employees (reflection)
+
+Ran get_stations for all 3 shifts with example-input-1 and findall got everything i expected. Morning only has stations 1 and 2, so station 3 being idle works and it still shows up for evening and night. The employee findall got all 26 people. Next up is the min and max limits.
