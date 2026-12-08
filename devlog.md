@@ -23,3 +23,9 @@ Ran get_stations for all 3 shifts with example-input-1 and findall got everythin
 ### Session 2 - Minimum and maximum limits (planning)
 
 Next im working on the minimum and maximum number of workers. I want to have a separate predicate for this so I can figure out how many people are still needed for the stations that havent been filled yet.
+
+## December 8, 2026 - 1:37 AM
+
+### Session 2 - Minimum and maximum limits (reflection)
+
+The recursion adds up the mins and maxes like i wanted, all 4 test queries gave the right answers (0/0, 2/4, 5/10 and false). The slot with min 5 and max 2 gets rejected because of the A =< B check, which is good. It also only gives one answer so it wont mess with backtracking later. In fill im going to use limits on the stations that are left so I know how many people I have to save for them.
