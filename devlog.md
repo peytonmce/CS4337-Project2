@@ -17,3 +17,9 @@ For this part im mainly looking at how to get all the workstation information. I
 ### Session 1 - Workstations and employees (reflection)
 
 Ran get_stations for all 3 shifts with example-input-1 and findall got everything i expected. Morning only has stations 1 and 2, so station 3 being idle works and it still shows up for evening and night. The employee findall got all 26 people. Next up is the min and max limits.
+
+## December 8, 2026 - 1:37 AM
+
+### Session 2 - Minimum and maximum limits (planning)
+
+Next im working on the minimum and maximum number of workers. I want to have a separate predicate for this so I can figure out how many people are still needed for the stations that havent been filled yet.
