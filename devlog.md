@@ -53,3 +53,9 @@ Now I want to get all the smaller parts working together. The main thing is maki
 ### Session 4 - Putting the scheduler together (reflection)
 
 plan(P) gave a full schedule right away with example-input-1, and its plan(M,E,N) with the right stations in each shift (no station 3 in the morning). I wrote a check that makes sure everyone is used exactly once, the min and max are followed, and nobody is somewhere they want to avoid, and the first 2000 plans from backtracking all passed and were all different. The testing.pl queries like no_work and works_at(P,_,ophelia,1) never came back true, but running them as one big query just keeps searching (I stopped them after 60 seconds) since there are a ton of possible plans. So I didnt find a bug but I also cant say it checked every plan, the 2000 plans I checked are all early in the search. Next is running the other example files and some edge cases.
+
+## December 8, 2026 - 9:52 AM
+
+### Session 5 - Final testing and cleanup (planning)
+
+The main code is together now so I want to run all the example files and make sure everything works. Im also going to test a few smaller cases that arent in the examples just to make sure I didnt miss anything. After that I need to finish the readme and check the git repo.
