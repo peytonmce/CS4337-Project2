@@ -41,3 +41,9 @@ This part is probably going to be a little harder since I have to keep track of 
 ### Session 3 - Picking employees (reflection)
 
 Made a small test file with 4 people where ben cant work station 1 and cal cant work nights, and all 12 checks passed. Picking 0 just gives back everyone as leftover, and the pick and skip cases split people right so nobody shows up in both lists. Ben and cal never got picked where they arent allowed but they still stayed in the leftover list for later. Backtracking gave all 6 pairs for picking 2 and no repeats, and asking for more people than can work just fails. Didnt run into any recursion problems, the length check in the skip case also stops it from trying stuff that cant work.
+
+## December 8, 2026 - 5:22 AM
+
+### Session 4 - Putting the scheduler together (planning)
+
+Now I want to get all the smaller parts working together. The main thing is making sure there are enough people left for the other stations and that nobody gets assigned twice. I also need to split the final list back into the 3 different shifts.
