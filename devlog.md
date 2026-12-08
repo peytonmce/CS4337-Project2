@@ -29,3 +29,9 @@ Next im working on the minimum and maximum number of workers. I want to have a s
 ### Session 2 - Minimum and maximum limits (reflection)
 
 The recursion adds up the mins and maxes like i wanted, all 4 test queries gave the right answers (0/0, 2/4, 5/10 and false). The slot with min 5 and max 2 gets rejected because of the A =< B check, which is good. It also only gives one answer so it wont mess with backtracking later. In fill im going to use limits on the stations that are left so I know how many people I have to save for them.
+
+## December 8, 2026 - 2:12 AM
+
+### Session 3 - Picking employees (planning)
+
+This part is probably going to be a little harder since I have to keep track of who has already been picked. I also need to check both restrictions before adding someone to a station. If someone cant work there I still need to keep them in the list for another station.
